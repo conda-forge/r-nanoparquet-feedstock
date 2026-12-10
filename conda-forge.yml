@@ -12,3 +12,5 @@ provider:
   win_64: azure
   osx_arm64: default
 test: native_and_emulated
+bot:
+  automerge: true
