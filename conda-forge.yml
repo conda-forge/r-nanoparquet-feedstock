@@ -1,3 +1,5 @@
+bot:
+  automerge: true
 build_platform:
   linux_ppc64le: linux_64
 conda_build:
@@ -9,8 +11,6 @@ github:
 provider:
   linux_aarch64: default
   linux_ppc64le: azure
-  win_64: azure
   osx_arm64: default
+  win_64: azure
 test: native_and_emulated
-bot:
-  automerge: true

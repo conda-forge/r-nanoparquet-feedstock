@@ -3,7 +3,7 @@
 
 package:
   name: r-nanoparquet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c9a462cf175f88a02c507e9b53a0c41be0a9c27cd71b3e7cddc61858541094b0
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
